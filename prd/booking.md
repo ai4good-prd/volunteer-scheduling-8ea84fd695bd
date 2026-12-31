@@ -11,3 +11,6 @@ Volunteers book themselves.
 
 The rota is a spreadsheet.
 <!-- sources: ["rota.txt"] -->
+
+Volunteers can book a Saturday shift a week ahead.
+<!-- sources: [] -->
